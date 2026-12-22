@@ -45,9 +45,11 @@ header .logo{grid-column:2;grid-row:1;width:200px}header h1{grid-column:1;grid-r
 ul{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-@media(min-width:600px){article p,header p,footer p,.per-locatie>p{text-align:justify;hyphens:auto;-webkit-hyphens:auto;hyphenate-limit-chars:9 4 4}}
+@media(min-width:600px){article p,header p,footer p,.per-locatie>p{text-align:justify;hyphens:none;-webkit-hyphens:none}}
 header h1{background:var(--geel);color:#000;padding:14px 18px 18px;width:fit-content;max-width:100%;justify-self:start}
 p+p{margin-top:14px}.per-locatie>p+p{margin-top:14px}
+article p a{color:var(--blauw);font-weight:700}
+.kader{border:2px solid #000;border-left:12px solid var(--geel);padding:16px 18px;margin-top:18px}@media(min-width:600px){.kader p{text-align:left}}
 </style>
 </head>
 <body>
@@ -60,24 +62,24 @@ p+p{margin-top:14px}.per-locatie>p+p{margin-top:14px}
 <main>
 <section class="uitleg">
 <article><h2>Hoe het werkt</h2><p>Per locatie leggen we de werkelijke kosten naast de betaalde voorschotten.</p>
-<p>Is er geen tekort, dan betaalt niemand bij. Is er wel een tekort, dan berekenen we jouw deel van de kosten volgens je m² en gebruiksduur, zoals overeengekomen in de contracten.</p>
-<p>Daar trekken we de voorschotten van af die je zelf al betaalde.</p>
+<p><strong>Is er geen tekort, dan betaalt niemand bij.</strong> Is er wel een tekort, dan berekenen we jouw deel van de kosten <strong>volgens je m² en gebruiksduur</strong>, zoals overeengekomen in de contracten.</p>
+<p><strong>Daar trekken we de voorschotten van af die je zelf al betaalde.</strong></p>
 <p>Een model dat meer rekening houdt met individueel verbruik wordt bekeken, maar is complex en vraagt om betrouwbare monitoring van zaken die nu eenmaal niet zo eenvoudig te monitoren zijn. Aka niet voor nu!</p></article>
-<article><h2>Welke kosten draagt Stadsmakers</h2><p>Een deel van de inkomsten uit events (10 tot 15%) en deelruimtes (25%) gaat naar de verbruikskosten. Al dat gerommel, gedeel en gefeest levert dus ook iets op!</p>
-<p>Om onze ateliers betaalbaar te houden, kiezen we er bewust voor om voor de afgelopen periode 15% van de individuele verbruikskosten van onze coöperanten mee te dragen.</p>
-<p>We hebben verschillende percentages naast elkaar gelegd en gekozen voor wat we als coöperatie op dit moment financieel kunnen dragen.</p>
-<p>Nog geen coöperant? Je weet ons te vinden!</p></article>
+<article><h2>Welke kosten draagt Stadsmakers</h2><p>Een deel van de inkomsten uit <strong>events (10 tot 15%) en deelruimtes (25%)</strong> gaat naar de verbruikskosten. Al dat gerommel, gedeel en gefeest levert dus ook iets op!</p>
+<p>Om onze ateliers betaalbaar te houden, kiezen we er bewust voor om voor de afgelopen periode <strong>15% van de individuele verbruikskosten van onze coöperanten</strong> mee te dragen. Ben je coöperant? Dan wordt deze korting automatisch toegepast in je afrekening.</p>
+<p><strong>Hoe komen we aan dit percentage?</strong> We hebben verschillende percentages naast elkaar gelegd en gekozen voor wat we als coöperatie op dit moment financieel kunnen dragen.</p>
+<p><strong>Nog geen coöperant?</strong> <a href="https://forms.gle/VkJt9c2fmXnShCxU6" target="_blank" rel="noopener">Doe je aanvraag</a> om in de toekomst van alle voordelen voor coöperanten te genieten.</p></article>
 <article><h2>Wat volgt</h2><p>In januari bekijken we met de raad van bestuur hoe we voor onze locaties in eigen beheer de voorschotten en de financiële tegemoetkoming voor coöperanten beter kunnen afstemmen op de begroting van 2027.</p>
-<p>Het percentage van 15% ligt dus nog niet vast voor volgend jaar. Waar nodig nemen we dit mee naar een volgende Breinmakers voor coöperanten en/of de Algemene Vergadering in juni.</p>
-<p>Tot er een beslissing is, blijven de voorschotten op Wiedauwkaai, Stadshaven en Stiltemakers ongewijzigd.</p>
-<p>Bij eventuele wijzigingen brengen we jullie op voorhand op de hoogte, zodat iedereen voldoende tijd heeft om zich hierop voor te bereiden.</p></article>
+<p><strong>Het percentage van 15% ligt dus nog niet vast voor volgend jaar.</strong> Waar nodig nemen we dit mee naar een volgende Breinmakers voor coöperanten en/of de Algemene Vergadering in juni.</p>
+<div class="kader"><p>Tot er een beslissing is, <strong>blijven de voorschotten op Wiedauwkaai, Stadshaven en Stiltemakers ongewijzigd</strong>.</p>
+<p>Bij eventuele wijzigingen brengen we jullie op voorhand op de hoogte, zodat iedereen voldoende tijd heeft om zich hierop voor te bereiden.</p></div></article>
 </section>
 <section class="per-locatie">
 <h2>Overzicht per locatie</h2>
 <p>De berekening werd per locatie gemaakt. Wat dit voor jouw locatie betekent, lees je hieronder.</p>
-<p>Moet je bijbetalen, dan ontvang je je afrekening en factuur asap via mail.</p>
-<p>Zit je op Wiedauwkaai, Stadshaven of Fohrstraat 31 en ontvang je geen afrekening? Dan moet je voor deze periode niets bijbetalen.</p>
-<p>Voor Stiltemakers en Houtdok is het nog te vroeg.</p>
+<div class="kader"><p><strong>Moet je bijbetalen,</strong> dan ontvang je je afrekening en factuur asap via mail.</p>
+<p>Zit je op Wiedauwkaai, Stadshaven of Fohrstraat 31 en ontvang je <strong>geen afrekening?</strong> Dan moet je voor deze periode niets bijbetalen.</p>
+<p>Voor Stiltemakers en Houtdok is het nog te vroeg. Deze locaties worden in de loop van 2027 afgerekend.</p></div>
 <nav class="locaties" id="locaties" aria-labelledby="kies">
 <h3 id="kies">Kies je locatie</h3>
 <ul>
@@ -90,41 +92,42 @@ p+p{margin-top:14px}.per-locatie>p+p{margin-top:14px}
 </nav>
 <article id="wiedauwkaai">
 <div><h3>Wiedauwkaai</h3><span class="label">niets bijbetalen</span></div>
-<div><p>Niemand moet bijbetalen voor 2026!</p>
-<p>Een deel van de inkomsten uit events (10 tot 15%) en deelruimtes (25%) dekte in totaal 46% van de verbruikskosten. Samen met jullie voorschotten was dit voldoende om alle uitgaven te dekken.</p>
+<div><p><strong>Niemand moet bijbetalen voor 2026!</strong></p>
+<p>Een deel van de inkomsten uit events (10 tot 15%) en deelruimtes (25%) dekte in totaal <strong>46% van de verbruikskosten</strong>. Samen met jullie voorschotten was dit voldoende om alle uitgaven te dekken.</p>
 <p>Dikke merci aan iedereen die daar mee zijn schouders onder zette!!</p></div>
 </article>
 <article id="stadshaven">
 <div><h3>Stadshaven</h3><span class="label">afrekening volgt</span></div>
-<div><p>Een deel van de inkomsten uit events (10 tot 15%), deelruimtes (25%) en Atelier Overboord (25%) dekte zo'n 44% van de totale verbruikskosten op Stadshaven. Samen met jullie voorschotten volstonden die inkomsten net niet om alle kosten te dekken.</p>
-<p>Moet je bijbetalen, dan ontvang je binnenkort je afrekening sinds de opstart in 2025. Krijg je geen afrekening, dan hoef je niets bij te betalen.</p>
-<p>Ben je coöperant, dan gaat er nog eens 15% van jouw deel af.</p>
+<div><p>Een deel van de inkomsten uit events (10 tot 15%), deelruimtes (25%) en Atelier Overboord (25%) dekte zo'n <strong>44% van de totale verbruikskosten</strong> op Stadshaven. Samen met jullie voorschotten volstonden die inkomsten net niet om alle kosten te dekken.</p>
+<p>Moet je bijbetalen, dan ontvang je binnenkort je afrekening sinds de opstart in 2025. <strong>Krijg je geen afrekening, dan hoef je niets bij te betalen.</strong></p>
+<p>Ben je coöperant, dan gaat er nog eens <strong>15% korting van jouw deel af</strong>. Deze korting wordt automatisch toegevoegd aan jouw afrekening.</p>
 <p>Bij deze ook een warme uitnodiging om mee dingen in het leven te zetten op Stadshaven. Wil je iets lanceren? Laat maar komen!</p></div>
 </article>
 <article id="stiltemakers">
 <div><h3>Stiltemakers</h3><span class="label">nog te vroeg</span></div>
 <div><p>Voor een afrekening is het nog te vroeg.</p>
-<p>Wel al even een heads up, op basis van de huidige facturen zullen de voorschotten waarschijnlijk niet volstaan volgens onze berekeningen.</p>
+<p>Wel al even een heads up, op basis van de huidige facturen <strong>zullen de voorschotten waarschijnlijk niet volstaan</strong> volgens onze berekeningen.</p>
 <p>Jullie zitten in een prachtige villa en het verbruik lijkt die standaard momenteel te weerspiegelen. Graag dus zorgzaam blijven omgaan met jullie verbruik.</p>
-<p>Ook hier kunnen coöperatieve events en het gebruik van de deelruimtes door externen een verschil maken in jullie afrekening. Heb je een idee? Laat het ons weten!</p></div>
+<p>Ook hier kunnen coöperatieve events en het gebruik van de deelruimtes door externen een verschil maken in jullie afrekening. <strong>Heb je een idee? Laat het ons weten!</strong></p></div>
 </article>
 <article id="fohrstraat-31-en-tuin">
 <div><h3>Fohrstraat 31 en tuin</h3><span class="label">afrekening volgt</span></div>
-<div><p>De verbruikskosten liggen een pak hoger dan de voorschotten.</p>
+<div><p>De verbruikskosten liggen <strong>een pak hoger dan de voorschotten</strong>.</p>
 <p>Omdat we deze site in opdracht van Future Media beheren, gelden hier andere financiële afspraken dan op onze locaties in eigen beheer. Na overleg met Future Media worden de kosten integraal doorgerekend aan de gebruikers.</p>
-<p>Vanuit Stadsmakers kiezen we ervoor om ook hier 15% van de individuele verbruikskosten van onze coöperanten mee te dragen.</p>
+<p>Vanuit Stadsmakers kiezen we ervoor om <strong>ook hier 15% van de individuele verbruikskosten van onze coöperanten</strong> mee te dragen.</p>
 <p>In de nieuwe contracten voor 2027 worden de voorschotten aangepast aan het werkelijke verbruik. Individuele situaties bekijken we graag samen.</p></div>
 </article>
 <article id="houtdok">
 <div><h3>Houtdok</h3><span class="label">via Future Media</span></div>
 <div><p>De EGW loopt hier volledig via Future Media.</p>
-<p>In januari bezorgen we hen de elektriciteitsmeterstanden. Zij bekijken of een afrekening nodig is.</p></div>
+<p><strong>In januari bezorgen we hen de elektriciteitsmeterstanden.</strong> Zij bekijken of een afrekening nodig is.</p></div>
 </article>
 </section>
 </main>
 <footer>
 <h2>Good to know</h2>
 <p>Heb je nog vragen of is je afrekening wat veel om in één keer te betalen? Laat maar weten via een antwoord op de mail met je afrekening of via <a href="mailto:info@stadsmakers.gent">info@stadsmakers.gent</a>, dan bekijken we het samen!</p>
+<p>We stelden de afrekeningen met veel zorg op, met wat hulp van AI om alle facturen en gegevens samen te brengen. Is er toch iets door de mazen van het net geglipt? Laat het gerust weten, dan zetten we het samen recht.</p>
 </footer>
 </body>
 </html>
